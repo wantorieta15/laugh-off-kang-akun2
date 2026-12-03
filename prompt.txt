@@ -1,0 +1,5 @@
+Bounty: The One-Line Laugh-Off (u-kangdanker-the-one-line-laugh-off-2ad8b2c9), $2, one funny line.
+Formula: 94-146 chars, 2-3 short staccato sentences, setup -> beat -> punch in the last clause,
+one hyper-specific detail ($4.75, 12 minutes), at most 1 em-dash, dialogue/quote when it fits.
+Entry (Akun 2 @wantorieta15): "I fed the parking meter $4.75 for two hours. It gave me 12 minutes, printed 'HAVE A NICE DAY', and ate my last dollar as a tip."
+Program: main.py writes exactly that line to /output/entry.txt (no trailing newline).
